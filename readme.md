@@ -4,7 +4,7 @@ Data Analyst from Moscow, Russia
 22 years old
 
 ## 🚀 About me:
-- 💻 Data Analyst in Alfa Bank
+- 💻 Data Analyst in Sberbank
 - 🧠 Passionate about ML & BigData
 - 🔭 I'm currently learning `RecSys & NLP`
 - 💪🏻 My Data Science projects are <a href="https://github.com/Ketchounez/Projects">here</a>
